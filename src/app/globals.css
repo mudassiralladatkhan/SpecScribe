@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+:root {
+  --background: #020617; /* slate-950 */
+  --foreground: #f8fafc; /* slate-50 */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* Custom CSS Animations */
+@keyframes wave-pulse {
+  0%, 100% { transform: scaleY(0.2); }
+  50% { transform: scaleY(1); }
+}
+
+.animate-wave-1 {
+  animation: wave-pulse 0.8s ease-in-out infinite;
+  transform-origin: bottom;
+}
+
+.animate-wave-2 {
+  animation: wave-pulse 1.2s ease-in-out infinite;
+  transform-origin: bottom;
+}
+
+.animate-wave-3 {
+  animation: wave-pulse 1.5s ease-in-out infinite;
+  transform-origin: bottom;
+}
+
+.animate-wave-4 {
+  animation: wave-pulse 1s ease-in-out infinite;
+  transform-origin: bottom;
+}
+
+.animate-wave-5 {
+  animation: wave-pulse 1.3s ease-in-out infinite;
+  transform-origin: bottom;
+}
+
+.animate-wave-6 {
+  animation: wave-pulse 0.9s ease-in-out infinite;
+  transform-origin: bottom;
+}
+
+.animate-wave-7 {
+  animation: wave-pulse 1.6s ease-in-out infinite;
+  transform-origin: bottom;
+}
+
+/* Custom glow effect */
+.glow-teal {
+  box-shadow: 0 0 30px -5px rgba(34, 211, 238, 0.15);
+}
+
+.glow-emerald {
+  box-shadow: 0 0 30px -5px rgba(52, 211, 153, 0.15);
+}
+
+/* Custom text cursor blink */
+@keyframes cursor-blink {
+  50% { opacity: 0; }
+}
+.animate-cursor {
+  animation: cursor-blink 1s step-start infinite;
+}
