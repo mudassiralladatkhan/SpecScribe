@@ -173,7 +173,7 @@ export default function BookDemoPage() {
                 <li className="flex gap-3">
                   <span className="text-cyan-400 font-bold shrink-0">✓</span>
                   <div>
-                    <span className="font-bold text-white block">HIPAA Security & BAA Signing</span>
+                    <span className="font-bold text-white block">HIPAA-Aligned Security &amp; Pilot Onboarding</span>
                     Overview of data retention policies and technical safeguard details.
                   </div>
                 </li>
@@ -416,7 +416,7 @@ export default function BookDemoPage() {
       {/* Footer */}
       <footer className="border-t border-slate-900 bg-slate-950 py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-slate-500">
-          <p>© {new Date().getFullYear()} SpecScribe Inc. HIPAA Compliant Hosting.</p>
+          <p>© {new Date().getFullYear()} SpecScribe. HIPAA-Aligned Hosting.</p>
         </div>
       </footer>
 

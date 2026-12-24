@@ -69,7 +69,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <span className="font-bold text-white block">Office Address</span>
-                  <p>SpecScribe Inc. <br />500 Healthcare Plaza, Suite 900 <br />San Francisco, CA 94103</p>
+                  <p>SpecScribe <br />500 Healthcare Plaza, Suite 900 <br />San Francisco, CA 94103</p>
                 </div>
                 <div>
                   <span className="font-bold text-white block">Security & Auditing</span>
@@ -175,7 +175,7 @@ export default function ContactPage() {
       {/* Footer */}
       <footer className="border-t border-slate-900 bg-slate-950 py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-slate-500">
-          <p>© {new Date().getFullYear()} SpecScribe Inc. HIPAA Compliant Hosting.</p>
+          <p>© {new Date().getFullYear()} SpecScribe. HIPAA-Aligned Hosting.</p>
         </div>
       </footer>
 

@@ -47,7 +47,7 @@ export default function PrivacyPage() {
 
             <h2 className="text-lg font-bold text-white mt-8">2. HIPAA Data Integrity</h2>
             <p>
-              Patient information processed by our integration API complies with HIPAA Administrative Safeguards. BAA agreements are executed with all covered entities to ensure appropriate security protections.
+              Patient information processed by our integration API is architected around HIPAA Administrative Safeguards, with workflows designed to support BAA requirements for covered entities during clinical pilots and onboarding.
             </p>
 
             <h2 className="text-lg font-bold text-white mt-8">3. Security Operations</h2>
@@ -62,7 +62,7 @@ export default function PrivacyPage() {
       {/* Footer */}
       <footer className="border-t border-slate-900 bg-slate-950 py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-slate-500">
-          <p>© {new Date().getFullYear()} SpecScribe Inc. HIPAA Compliant Hosting.</p>
+          <p>© {new Date().getFullYear()} SpecScribe. HIPAA-Aligned Hosting.</p>
         </div>
       </footer>
 

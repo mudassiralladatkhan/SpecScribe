@@ -78,7 +78,7 @@ export default function AboutPage() {
             </div>
             <div>
               <p className="text-3xl font-black text-emerald-400">100%</p>
-              <p className="text-[10px] text-slate-500 uppercase font-bold tracking-wider mt-1">HIPAA BAA Compliant</p>
+              <p className="text-[10px] text-slate-500 uppercase font-bold tracking-wider mt-1">HIPAA-Aligned Architecture</p>
             </div>
           </div>
 
@@ -88,7 +88,7 @@ export default function AboutPage() {
       {/* Footer */}
       <footer className="border-t border-slate-900 bg-slate-950 py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-slate-500">
-          <p>© {new Date().getFullYear()} SpecScribe Inc. HIPAA Compliant Hosting.</p>
+          <p>© {new Date().getFullYear()} SpecScribe. HIPAA-Aligned Hosting.</p>
         </div>
       </footer>
 

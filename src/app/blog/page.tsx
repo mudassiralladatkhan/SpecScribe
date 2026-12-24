@@ -102,7 +102,7 @@ export default function BlogPage() {
       {/* Footer */}
       <footer className="border-t border-slate-900 bg-slate-950 py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-slate-500">
-          <p>© {new Date().getFullYear()} SpecScribe Inc. HIPAA Compliant Cloud.</p>
+          <p>© {new Date().getFullYear()} SpecScribe. HIPAA-Aligned Cloud.</p>
         </div>
       </footer>
 

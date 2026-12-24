@@ -47,7 +47,7 @@ export default function PricingPage() {
               Simple, Predictable Pricing
             </p>
             <p className="text-slate-400 mt-4 leading-relaxed text-base">
-              No hidden fees. Every plan includes our HIPAA-compliant data security protocol and full BAA documentation.
+              No hidden fees. Every plan includes our HIPAA-aligned data security architecture and transient audio processing.
             </p>
 
             {/* Toggle Switch */}
@@ -125,7 +125,7 @@ export default function PricingPage() {
                 <li className="flex items-center gap-2"><span className="text-cyan-400 font-bold">✓</span> Auto-Generated ICD-11 coding</li>
                 <li className="flex items-center gap-2"><span className="text-cyan-400 font-bold">✓</span> Epic / Cerner Direct EHR Integration</li>
                 <li className="flex items-center gap-2"><span className="text-cyan-400 font-bold">✓</span> Custom SOAP Template builders</li>
-                <li className="flex items-center gap-2"><span className="text-cyan-400 font-bold">✓</span> Dedicated BAA Signed Contracts</li>
+                <li className="flex items-center gap-2"><span className="text-cyan-400 font-bold">✓</span> BAA-ready pilot onboarding</li>
               </ul>
             </div>
 
@@ -150,7 +150,7 @@ export default function PricingPage() {
                 <li className="flex items-center gap-2">✓ Multi-site clinic billing integration</li>
                 <li className="flex items-center gap-2">✓ Custom on-premise local deployments</li>
                 <li className="flex items-center gap-2">✓ Dedicated AI model fine-tuning support</li>
-                <li className="flex items-center gap-2">✓ SOC2 Type II custom compliance audit</li>
+                <li className="flex items-center gap-2">✓ Custom security & compliance review</li>
                 <li className="flex items-center gap-2">✓ Dedicated SLA Support Account managers</li>
               </ul>
             </div>
@@ -196,7 +196,7 @@ export default function PricingPage() {
                     <td className="py-3">Custom endpoints</td>
                   </tr>
                   <tr>
-                    <td className="py-3 font-semibold text-white">HIPAA compliance & BAA</td>
+                    <td className="py-3 font-semibold text-white">HIPAA-aligned safeguards</td>
                     <td className="py-3">Yes</td>
                     <td className="py-3 text-cyan-400">Yes</td>
                     <td className="py-3">Yes</td>
@@ -218,7 +218,7 @@ export default function PricingPage() {
       {/* Footer */}
       <footer className="border-t border-slate-900 bg-slate-950 py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-slate-500">
-          <p>© {new Date().getFullYear()} SpecScribe Inc. HIPAA Compliant Hosting.</p>
+          <p>© {new Date().getFullYear()} SpecScribe. HIPAA-Aligned Hosting.</p>
         </div>
       </footer>
 

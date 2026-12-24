@@ -37,4 +37,4 @@ This repository is pre-configured with `netlify.toml` for zero-config Netlify co
 - **Publish directory**: `out`
 
 ---
-© 2026 SpecScribe Inc. HIPAA Compliant Architecture.
+© 2026 SpecScribe. HIPAA-Aligned Architecture.

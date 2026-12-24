@@ -33,7 +33,7 @@ export default function SecurityPage() {
           <div className="text-center max-w-3xl mx-auto">
             <h1 className="text-xs font-bold uppercase tracking-widest text-emerald-400 mb-3">Technical Safeguards</h1>
             <p className="text-4xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight">
-              HIPAA & SOC2 Enterprise-Grade Security
+              HIPAA-Aligned Security Architecture
             </p>
             <p className="text-slate-400 mt-4 leading-relaxed text-base">
               SpecScribe is designed specifically to meet the strict technical administrative requirements of modern healthcare providers.
@@ -67,22 +67,22 @@ export default function SecurityPage() {
 
             <div className="p-6 bg-slate-900 border border-slate-800 rounded-xl space-y-3">
               <span className="text-lg">📜</span>
-              <h3 className="text-base font-bold text-white">Business Associate Agreement (BAA)</h3>
+              <h3 className="text-base font-bold text-white">BAA-Ready Pilot Workflows</h3>
               <p className="text-xs text-slate-400 leading-relaxed">
-                We sign Business Associate Agreements (BAAs) with all licensed clinics, establishing clear legal frameworks regarding data handling and privacy.
+                Our architecture and data-handling controls are designed to support Business Associate Agreements (BAAs) as clinics move from pilot evaluation into production.
               </p>
             </div>
           </div>
 
           {/* Infrastructure */}
           <div className="p-8 rounded-2xl bg-slate-900 border border-slate-800 space-y-6">
-            <h3 className="text-lg font-bold text-white">Security & Audits Checklist</h3>
+            <h3 className="text-lg font-bold text-white">Security & Safeguards Checklist</h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs text-slate-300">
               <div className="flex items-center gap-2">
-                <span className="text-emerald-400">✓</span> HIPAA compliance validated
+                <span className="text-emerald-400">✓</span> HIPAA-aligned encryption & transient audio design
               </div>
               <div className="flex items-center gap-2">
-                <span className="text-emerald-400">✓</span> SOC2 Type II audit certified
+                <span className="text-emerald-400">✓</span> Zero-persistence audio & least-privilege access controls
               </div>
               <div className="flex items-center gap-2">
                 <span className="text-emerald-400">✓</span> Single Sign-On (SSO) & SAML support
@@ -105,7 +105,7 @@ export default function SecurityPage() {
       {/* Footer */}
       <footer className="border-t border-slate-900 bg-slate-950 py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-slate-500">
-          <p>© {new Date().getFullYear()} SpecScribe Inc. Safe & HIPAA Compliant.</p>
+          <p>© {new Date().getFullYear()} SpecScribe. HIPAA-Aligned Architecture.</p>
         </div>
       </footer>
 

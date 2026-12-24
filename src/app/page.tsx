@@ -655,7 +655,7 @@ export default function Home() {
                 </button>
                 <div className={`transition-all duration-300 ease-in-out ${activeFaq === 0 ? 'max-h-40 opacity-100 border-t border-slate-900 p-5' : 'max-h-0 opacity-0 pointer-events-none'}`}>
                   <p className="text-sm text-slate-400 leading-relaxed">
-                    Yes, absolutely. SpecScribe deploys end-to-end encryption (AES-256 for data-at-rest and TLS 1.3 for data-in-transit). We sign formal Business Associate Agreements (BAAs) with all medical practices, maintain SOC2 compliance audits, and do not persist patient audio recordings after note generation.
+                    SpecScribe deploys end-to-end encryption (AES-256 for data-at-rest and TLS 1.3 for data-in-transit) and is architected for HIPAA-aligned clinic pilots. We do not persist patient audio recordings after note generation, and our workflows are designed to support BAA requirements for clinical deployments.
                   </p>
                 </div>
               </div>
@@ -753,7 +753,7 @@ export default function Home() {
                 </div>
 
                 <p className="text-xs text-slate-500 mt-2">
-                  No credit card required. Cancel anytime. Full BAA provided upon registration.
+                  No credit card required. Cancel anytime. Built for clinic pilots.
                 </p>
               </div>
 
@@ -795,7 +795,7 @@ export default function Home() {
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 text-xs text-slate-500 text-center sm:text-left">
-            <p>© {new Date().getFullYear()} SpecScribe Inc. All rights reserved.</p>
+            <p>© {new Date().getFullYear()} SpecScribe. All rights reserved.</p>
             <p className="max-w-md">
               Disclaimer: SpecScribe is an ambient charting assistant. All generated notes and ICD-11 diagnostic classifications must be reviewed and signed off by a licensed medical practitioner prior to clinical and billing submission.
             </p>

@@ -13,7 +13,7 @@ const FAQ_ITEMS: FaqItem[] = [
   {
     category: 'security',
     q: 'Is SpecScribe fully HIPAA-compliant?',
-    a: 'Yes. SpecScribe adheres strictly to HIPAA privacy and security guidelines. We encrypt all data in transit using TLS 1.3 and at rest using AES-256 keys. We execute Business Associate Agreements (BAAs) with all clinics, support SOC2 audits, and do not persist diagnostic voice recordings on our servers once note rendering completes.'
+    a: 'SpecScribe is designed around HIPAA privacy and security safeguards for clinic pilots. We encrypt all data in transit using TLS 1.3 and at rest using AES-256 keys, support BAA-ready workflows for clinical onboarding, and do not persist diagnostic voice recordings on our servers once note rendering completes.'
   },
   {
     category: 'security',
@@ -156,7 +156,7 @@ export default function FaqPage() {
       {/* Footer */}
       <footer className="border-t border-slate-900 bg-slate-950 py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-slate-500">
-          <p>© {new Date().getFullYear()} SpecScribe Inc. HIPAA Compliant Hosting.</p>
+          <p>© {new Date().getFullYear()} SpecScribe. HIPAA-Aligned Architecture.</p>
         </div>
       </footer>
 
